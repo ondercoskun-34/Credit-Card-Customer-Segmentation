@@ -1,5 +1,9 @@
 # 💳 Credit Card Customer Segmentation
 
+## 🌐 Live Application
+
+[Launch Streamlit Application](https://ondercoskun-credit-card-segmentation.streamlit.app/)
+
 A machine learning project designed to segment credit card customers
 based on their financial behavior using unsupervised learning algorithms.
 
